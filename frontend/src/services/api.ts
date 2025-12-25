@@ -1,5 +1,6 @@
-import axios from 'axios';
+import axios from "axios";
 
 export const api = axios.create({
-    baseURL: 'http://localhost:8000/api/v1/'
-})
+  // Altere para o domínio que você configurou no Herd
+  baseURL: "http://backend.test/api/v1/"
+});
